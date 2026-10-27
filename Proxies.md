@@ -2,6 +2,9 @@
 
 MHDDoS uses PyRoxy for proxy parsing, checking, and socket creation. Proxy files live in `files/proxies/`.
 
+> [!TIP]
+> A few low-latency proxies are usually better than thousands of dead ones. Check the list with `PROXYCHECK` before a long run.
+
 ## Proxy types
 
 | Value | Type | Notes |

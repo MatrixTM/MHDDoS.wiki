@@ -8,7 +8,7 @@ python3 start.py TOOLS
 
 Inside the console, type a tool name, then the requested value. `HELP` lists the tools. `BACK` returns to the console. `EXIT` closes it.
 
-## Tools
+## Tool reference
 
 | Tool | Input | What it does |
 |:--|:--|:--|

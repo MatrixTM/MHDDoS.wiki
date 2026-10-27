@@ -1,11 +1,33 @@
 # Web Panel
 
+> [!WARNING]
+> The panel can start processes. Keep it on `127.0.0.1` unless you have added a reverse proxy, TLS, and real authentication.
+
 The repository includes two panels:
 
 - **Node panel** — the default, started by `python3 start.py WEB` or `web/scripts/start.*`.
 - **Flask panel** — an optional Python panel in `web/app.py`.
 
 Both expose the same basic flow: choose a method, enter an authorized target, set threads and duration, start the task, watch the log.
+
+```mermaid
+flowchart LR
+    U[Browser] --> P[Panel]
+    P --> V[Validate target]
+    V --> S[start.py]
+    S --> L[Stream logs]
+```
+
+## On this page
+
+- [Install](#install)
+- [Start](#start)
+- [Configuration](#configuration)
+- [What the panel can do](#what-the-panel-can-do)
+- [Node panel layout](#node-panel-layout)
+- [Flask panel](#flask-panel)
+- [Security notes](#security-notes)
+- [Troubleshooting](#troubleshooting)
 
 ## Install
 

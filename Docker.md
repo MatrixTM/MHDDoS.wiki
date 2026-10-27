@@ -1,5 +1,8 @@
 # Docker
 
+> [!NOTE]
+> The image contains the CLI and wordlists. The web panel runs from a source checkout and needs Node.js.
+
 The container image is a small Python 3.12 image with the CLI and wordlists. It does not include the web panel.
 
 ## Pull

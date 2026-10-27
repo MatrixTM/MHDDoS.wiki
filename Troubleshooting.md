@@ -1,5 +1,18 @@
 # Troubleshooting
 
+> [!NOTE]
+> Run `python3 start.py DOCTOR` first. It catches most install and raw-socket problems faster than reading this page.
+
+## On this page
+
+- [Installation](#installation)
+- [Raw sockets](#raw-sockets)
+- [Proxies](#proxies)
+- [Layer 4](#layer-4)
+- [Layer 7](#layer-7)
+- [Web panel](#web-panel)
+- [Processes](#processes)
+
 Start with:
 
 ```bash

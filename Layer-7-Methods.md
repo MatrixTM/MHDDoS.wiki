@@ -1,8 +1,30 @@
 # Layer 7 Methods
 
-Layer 7 methods speak HTTP. They support HTTP and SOCKS proxies, a configurable number of requests per connection, and optional debug logging.
+> [!TIP]
+> Start with `GET`, `POST`, or `HEAD` on an authorized host. Add a bypass method only after you know the target's WAF is in the way.
+
+## On this page
+
+- [Requirements](#requirements)
+- [How requests are built](#how-requests-are-built)
+- [Method reference](#method-reference)
+- [Proxies](#proxies)
+- [Tuning](#tuning)
+- [Worker behaviour](#worker-behaviour)
 
 ## Requirements
+
+```mermaid
+flowchart LR
+    W[Worker] --> P{Proxy?}
+    P -->|yes| C[Proxy socket]
+    P -->|no| D[Direct socket]
+    C --> T{HTTPS?}
+    D --> T
+    T -->|yes| S[TLS 1.2+]
+    T -->|no| R[Send request]
+    S --> R
+```
 
 - A URL or hostname.
 - A proxy type and proxy file. Use `0` and an empty file to run without proxies.

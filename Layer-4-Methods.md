@@ -1,8 +1,27 @@
 # Layer 4 Methods
 
-Layer 4 methods work with IP addresses and ports. Most send packets directly; some need a proxy list, and the amplification methods need raw sockets and a reflector file.
+> [!TIP]
+> Run `python3 start.py DOCTOR` first. It tells you whether raw sockets are available, which decides if the SYN, ICMP, OVH-UDP, and amplification methods can run.
+
+## On this page
+
+- [Requirements](#requirements)
+- [Connection methods](#connection-methods)
+- [Game and voice methods](#game-and-voice-methods)
+- [Amplification methods](#amplification-methods)
+- [Proxies](#proxies)
+- [Worker behaviour](#worker-behaviour)
 
 ## Requirements
+
+```mermaid
+flowchart TD
+    M[Method] --> R{Raw socket?}
+    R -->|yes| S[Build IP/TCP/UDP headers]
+    R -->|no| N[Normal socket]
+    S --> P[Send packet]
+    N --> P
+```
 
 | Need | Methods |
 |:--|:--|

@@ -1,5 +1,24 @@
 # Usage
 
+> [!IMPORTANT]
+> The argument order differs between Layer 7 and Layer 4. Check the target position before copying an example.
+
+## On this page
+
+- [Layer 7](#layer-7)
+- [Layer 4](#layer-4)
+- [Commands](#commands)
+- [Debug mode](#debug-mode)
+- [Stopping a run](#stopping-a-run)
+
+```mermaid
+flowchart LR
+    A[start.py] --> B{first argument}
+    B -->|Layer 7 method| C[url + proxy args]
+    B -->|Layer 4 method| D[ip:port + threads/duration]
+    B -->|HELP, TOOLS, DOCTOR, WEB, STOP| E[command]
+```
+
 ## Command shape
 
 ```text

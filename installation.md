@@ -1,5 +1,8 @@
 # Installation
 
+> [!IMPORTANT]
+> MHDDoS requires Python 3.11 or newer. Older interpreters will fail while installing the current dependencies.
+
 ## Requirements
 
 | Component | Version | Needed for |

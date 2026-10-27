@@ -1,5 +1,8 @@
 # FAQ
 
+> [!TIP]
+> For command syntax, start with [Usage](Usage). For errors, use [Troubleshooting](Troubleshooting).
+
 ### Is MHDDoS free?
 
 Yes. The project is open source under the MIT license. Do not pay anyone for it. If someone is selling it, treat that as a scam.

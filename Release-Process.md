@@ -7,6 +7,15 @@ Releases are built from tags. Pushing a tag starts two workflows:
 
 ## Tag format
 
+```mermaid
+flowchart LR
+    T[git tag v2.4.x] --> R[Release workflow]
+    T --> D[Docker workflow]
+    R --> A[CLI archive]
+    R --> B[Web archive]
+    D --> G[GHCR image]
+```
+
 Use a version tag:
 
 ```bash
@@ -51,12 +60,12 @@ It rebuilds the archives and replaces the assets with `--clobber`. It does not m
 
 ## Pre-release checklist
 
-- `python start.py DOCTOR` passes on a clean install.
-- `ruff check` and `ruff format --check` pass.
-- `npm ci` and `npm run build` pass.
-- `docker compose config` is valid.
-- The README method counts match the code.
-- `git status` is clean.
+- [ ] `python start.py DOCTOR` passes on a clean install.
+- [ ] `ruff check` and `ruff format --check` pass.
+- [ ] `npm ci` and `npm run build` pass.
+- [ ] `docker compose config` is valid.
+- [ ] The README method counts match the code.
+- [ ] `git status` is clean.
 
 ## Rollback
 
